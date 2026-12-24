@@ -1,0 +1,11 @@
+{
+  "Port": 8888,
+  "Path": "",
+  "PublicDirectoryPath": "static",
+  "Mail": {
+    "Host": "127.0.0.1",
+    "Port": 1025,
+    "From": "sender@example.test",
+    "To": "inbox@example.test"
+  }
+}

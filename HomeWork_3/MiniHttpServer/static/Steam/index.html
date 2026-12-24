@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Войти — учебный макет Steam</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <img src="images/logo.svg" width="145" height="44" alt="Steam">
+      <nav><b>Магазин</b><span>Сообщество</span><span>Информация</span><span>Поддержка</span></nav>
+      <aside><span>⤓ &nbsp; Установить Steam</span> войти &nbsp; | &nbsp; язык ▾</aside>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h1>Войти</h1>
+      <div class="panel">
+        <form autocomplete="off">
+          <label for="demo">Имя участника</label>
+          <input id="demo" name="demoUser" required maxlength="40" value="Student" readonly>
+          <label for="text">Тестовое сообщение</label>
+          <input id="text" name="message" required maxlength="200" value="Привет из ОРИС!" readonly>
+          <p>Учебная форма. Не вводите логины и пароли.</p>
+          <button type="button" disabled>Отправить</button>
+        </form>
+        <div class="side">
+          <strong>Учебный режим</strong>
+          <div class="badge"><img src="images/mark.svg" alt="" width="105" height="105"></div>
+          <p>Макет для практики ОРИС.<br>Вход в Steam отключён.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div><h2>Первый раз в Steam?</h2><span class="create">Создать аккаунт</span></div>
+    <p>Это бесплатно и просто. Откройте для себя тысячи игр, в которые можно играть с миллионами новых друзей. <u>Узнайте больше о Steam</u></p>
+  </footer>
+</body>
+</html>

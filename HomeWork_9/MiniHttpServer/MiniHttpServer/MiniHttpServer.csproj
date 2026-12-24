@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="settings.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="static/**/*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Templates/**/*" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../Database/Setup.SQLite.sql" Link="Setup.SQLite.sql" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../MiniHttpServer.Framework/MiniHttpServer.Framework.csproj" />
+    <ProjectReference Include="../MiniHttpServer.ORM/MiniHttpServer.ORM.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.34" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
+    <PackageReference Include="Npgsql" Version="8.0.9" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.8" />
+  </ItemGroup>
+</Project>

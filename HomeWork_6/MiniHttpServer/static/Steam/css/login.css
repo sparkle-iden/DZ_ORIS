@@ -1,0 +1,37 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #181a21; font: 14px Arial, sans-serif; color: #fff }
+header { background: #171d25 }
+.top { position: relative; display: flex; align-items: center; gap: 32px; width: min(940px, 94%); height: 104px; margin: auto }
+nav { display: flex; gap: 13px; font-size: 15px; font-weight: bold; color: #dcdedf; text-transform: uppercase }
+nav b { color: #1a9fff; border-bottom: 3px solid }
+aside { position: absolute; top: 8px; right: 0; font-size: 11px; color: #b8b6b4 }
+aside span { display: inline-block; margin-right: 10px; padding: 5px 10px; color: #e5e4dc; background: #5c7e10 }
+main { min-height: 610px; padding: 82px 16px; background: radial-gradient(transparent, #181a21 85%), url('../images/background.jpg') top center / cover no-repeat }
+section { margin: auto; max-width: 700px }
+h1 { margin: 0 0 34px 16px; font-size: 32px }
+.panel { display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 24px; padding: 32px; min-height: 320px; border-radius: 4px; background: #181a21; box-shadow: 0 8px 35px #0005 }
+label, strong { display: block; color: #1999ff; font-weight: bold; text-transform: uppercase; font-size: 12px; letter-spacing: .3px; margin-bottom: 5px }
+label[for="text"] { color: #afafaf; font-weight: normal; margin-top: 15px }
+input { background: #32353c; color: #fff; padding: 10px; width: 100%; font-size: 15px; border: 1px solid transparent; border-radius: 2px }
+input:focus { outline: 1px solid #66c0f4 }
+input:hover { background: #393c44 }
+p { color: #afafaf; font-size: 13px; line-height: 1.5 }
+button, .create { display: inline-block; background: linear-gradient(95deg,#06bfff,#2d73ff); color: white; border: none; border-radius: 2px; padding: 9px 16px }
+button { display: block; width: min(270px,100%); margin: 22px auto 0; line-height: 28px; font: bold 16px/28px Arial; cursor: pointer }
+button:enabled:hover { filter: brightness(1.15) }
+button:disabled { cursor: default }
+.side { text-align: center }
+.badge { display: grid; place-items: center; background: #eaeef4; width: 164px; height: 164px; margin: 10px auto; border-radius: 9px }
+footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 44px; margin: 24px auto; text-align: center; padding: 16px }
+footer p { max-width: 310px; font-size: 14px }
+h2 { font-size: 20px; margin: 0 0 12px }
+@media (max-width: 880px) {
+  nav, aside { display: none }
+  .top { justify-content: center; height: 68px }
+}
+@media (max-width: 600px) {
+  .panel { grid-template-columns: 1fr; padding: 24px }
+  .badge { display: none }
+  main { padding: 40px 16px; min-height: auto }
+  footer { gap: 12px }
+}
